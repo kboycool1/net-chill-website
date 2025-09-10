@@ -1,0 +1,45 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container{
+    background: linear-gradient(60deg, #d80808 0%, #18191a 100%);
+    padding: 215;
+    border: 20px solid blue;
+    border-style: groove;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+.net{
+    margin: 40vh;
+    font-size: 14vh;
+    color:#ebd407b7;
+}
+
+button {
+    width: 150px;
+    height: 70px;
+    font-size: 1.5em;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    background-color: #07e3eb;
+    color: #3cf105;
+    transition: background-color 2.8s;
+}
+
+button:hover {
+    background-color: #0ee720;
+}
+
+    .pro{
+        text-decoration: none;
+        color: black;
+        font-size: 20px;
+    }
+   button:hover {
+    background-color: #09e71c;
+}
